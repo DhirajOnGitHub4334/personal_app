@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "848602571636",
+    "project_id": "dwapp-5e511",
+    "storage_bucket": "dwapp-5e511.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848602571636:android:f6cf0b997db24090224221",
+        "android_client_info": {
+          "package_name": "com.self.dw"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2iHs24zruZTtGi9YcgFX75ek-FEUaEvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

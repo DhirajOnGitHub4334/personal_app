@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dwapp-5e511",
+          "appId": "1:848602571636:android:f6cf0b997db24090224221",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dwapp-5e511",
+          "configurations": {
+            "android": "1:848602571636:android:f6cf0b997db24090224221",
+            "ios": "1:848602571636:ios:1d1a469e54c026be224221",
+            "macos": "1:848602571636:ios:1d1a469e54c026be224221",
+            "web": "1:848602571636:web:cea0cdb8ae005f3c224221",
+            "windows": "1:848602571636:web:ef83adc82955168d224221"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

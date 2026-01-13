@@ -1,0 +1,97 @@
+{
+  "project_data": [
+    {
+      "project_name": "Project 1",
+      "description": [
+        "1. This is Business Application (B2B).",
+        "2. Implemented Firebase Setup and Crashlytics Integration.",
+        "3. Developed real-time inventory management module with live updates.",
+        "4. Integrated payment gateway with multiple payment options support.",
+        "5. Built comprehensive reporting dashboard with data visualization.",
+        "6. Implemented role-based access control with multi-level permissions.",
+        "7. Optimized database queries for improved performance and scalability."
+      ]
+    },
+    {
+      "project_name": "Project 2",
+      "description": [
+        "1. This is Business to Consumer Application (B2B).",
+        "2. Set up Firebase Analytics and Performance Monitoring.",
+        "3. Developed responsive UI with modern React.js framework.",
+        "4. Implemented shopping cart and checkout functionality.",
+        "5. Integrated third-party logistics API for shipping calculations.",
+        "6. Built recommendation engine using machine learning algorithms.",
+        "7. Optimized mobile experience with progressive web app features."
+      ]
+    },
+    {
+      "project_name": "Project 3",
+      "description": [
+        "1. This is Business Application (B2B) for healthcare providers.",
+        "2. Configured Firebase Authentication and Security Rules.",
+        "3. Developed patient records management with HIPAA compliance.",
+        "4. Integrated telemedicine features with video conferencing API.",
+        "5. Built appointment scheduling system with calendar integration.",
+        "6. Implemented prescription management and digital signatures.",
+        "7. Added real-time notifications for appointment reminders."
+      ]
+    },
+    {
+      "project_name": "Field Workforce Management App",
+      "description": [
+        "1. This is a Business to Business (B2B) Application.",
+        "2. Implemented location tracking and attendance marking.",
+        "3. Developed order management with tracking functionality.",
+        "4. Created journey planning and task recording modules.",
+        "5. Integrated Firebase notifications and Crashlytics.",
+        "6. Implemented SSL pinning for secure communication.",
+        "7. Added root/jailbreak detection for enhanced security."
+      ]
+    },
+    {
+      "project_name": "Sales & Inventory Tracking App",
+      "description": [
+        "1. This is a Business to Business (B2B) Application.",
+        "2. Implemented location tracking and attendance management.",
+        "3. Developed QR/Barcode scanner integration for fast input.",
+        "4. Built feedback collection and reporting features.",
+        "5. Managed inventory with in and out tracking modules.",
+        "6. Added user profile management features.",
+        "7. Integrated Firebase Crashlytics for app stability monitoring."
+      ]
+    },
+    {
+      "project_name": "Inventory Management App",
+      "description": [
+        "1. This is a Business to Business (B2B) Application.",
+        "2. Developed product incoming and outgoing tracking.",
+        "3. Built order processing and parts management system.",
+        "4. Implemented location-based operations support.",
+        "5. Integrated Firebase notifications for real-time updates."
+      ]
+    },
+    {
+      "project_name": "Distributor Management App",
+      "description": [
+        "1. This is a Business to Business (B2B) Application.",
+        "2. Implemented bulk transaction management for distributors.",
+        "3. Developed retailer listing with location tracking.",
+        "4. Integrated Firebase setup with notifications and Crashlytics.",
+        "5. Added live video streaming using MethodChannel.",
+        "6. Built custom WebView with extended functionality."
+      ]
+    },
+    {
+      "project_name": "Regional Manager (RM) App",
+      "description": [
+        "1. This is a Business to Business (B2B) Application.",
+        "2. Integrated Firebase services and Crashlytics.",
+        "3. Developed live video streaming via MethodChannel.",
+        "4. Built data visualization dashboards with charts and graphs.",
+        "5. Implemented location tracking and attendance marking.",
+        "6. Added content sharing functionality for collaboration.",
+        "7. Integrated custom WebView with advanced features."
+      ]
+    }
+  ]
+}
